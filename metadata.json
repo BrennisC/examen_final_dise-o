@@ -1,0 +1,8 @@
+{
+  "name": "PETCARE VET",
+  "description": "A comprehensive veterinary clinic management system featuring patient records, appointment scheduling, billing, inventory, and AI-assisted consultations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
